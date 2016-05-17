@@ -1,1 +1,1 @@
-Omniauth requires a secret called OMNIAUTH_FACEBOOK_SECRET to allow Facebook login.
+Omniauth requires a secret called OMNIAUTH_FACEBOOK_SECRET to allow Facebook [[login|home]].
