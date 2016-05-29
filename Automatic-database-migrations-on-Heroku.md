@@ -1,0 +1,1 @@
+https://github.com/gunpowderlabs/buildpack-ruby-rake-deploy-tasks
