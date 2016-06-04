@@ -2,3 +2,4 @@
 # Header 1
 ## Header 2
 ### Header 3
+<input class="btn btn-primary" type="submit" value="Remove from watchlist">
