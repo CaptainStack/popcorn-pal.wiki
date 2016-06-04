@@ -6,7 +6,6 @@ The unwitting user does not have a PopcornPal account but occasionally finds him
 | Tables   |      Are      |
 |----------|:-------------:|
 | col 2 is |               |
-| col 3 is |               |
     
 ## Social film-watcher
 Doesn't take movies that seriously, but enjoys watching them especially with other people. An infrequent attendee at movie theaters. Only watches movies in theater with friends or family, or perhaps the occasional date. This user is less interested in rating and reviewing movies publicly or having in-depth discussions of films with strangers, but they do like to know what their friends are watching and to have a pulse on what they thought.
