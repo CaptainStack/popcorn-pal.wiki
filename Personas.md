@@ -3,9 +3,9 @@ The following is an in-progress list of user personas that will represent the ki
 ## Unwitting user
 The unwitting user does not have a PopcornPal account but occasionally finds himself affected by it. Occasionally, he will see a friend's status update on Facebook containing some PopcornPal activity so he clicks on it and is now on the site. Additionally, he might use PopcornPal to look up information about a movie, or to read reviews as one might on IMDB or Rotten Tomatoes. Lastly, on occasion, he and his friend will be trying to decide what movie to watch, and his friend will use PopcornPal to assist them.
 
-| Tables   |      Are      |
+|          |               |
 |----------|:-------------:|
-| col 2 is |               |
+|          |               |
     
 ## Social film-watcher
 Doesn't take movies that seriously, but enjoys watching them especially with other people. An infrequent attendee at movie theaters. Only watches movies in theater with friends or family, or perhaps the occasional date. This user is less interested in rating and reviewing movies publicly or having in-depth discussions of films with strangers, but they do like to know what their friends are watching and to have a pulse on what they thought.
